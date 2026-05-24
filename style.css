@@ -1,0 +1,137 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: pink;
+    font-family: Arial;
+    overflow-x: hidden;
+}
+
+.container{
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+
+/* PHOTO */
+
+.photo{
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 0 25px red;
+    animation: zoom 3s infinite alternate;
+
+    /* PHOTO SIDHI KARNE KE LIYE */
+    transform: rotate(0deg);
+}
+
+/* HEADING */
+
+h1{
+    color: red;
+    font-size: 45px;
+    animation: glow 2s infinite alternate;
+    margin-top: 20px;
+}
+
+h2{
+    color: white;
+    font-size: 30px;
+}
+
+p{
+    color: white;
+    font-size: 22px;
+    padding: 0 20px;
+}
+
+h3{
+    color: white;
+    font-size: 24px;
+}
+
+/* BUTTON */
+
+button{
+    margin-top: 20px;
+    padding: 15px 30px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    background: red;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 20px red;
+}
+
+button:hover{
+    background: darkred;
+    transform: scale(1.08);
+}
+
+/* GLOW */
+
+@keyframes glow{
+
+    from{
+        text-shadow: 0 0 10px white;
+    }
+
+    to{
+        text-shadow: 0 0 30px red;
+    }
+
+}
+
+/* PHOTO ANIMATION */
+
+@keyframes zoom{
+
+    from{
+        transform: scale(1);
+    }
+
+    to{
+        transform: scale(1.05);
+    }
+
+}
+
+/* HEARTS */
+
+.heart{
+    position: fixed;
+    font-size: 35px;
+    animation: float 5s linear infinite;
+}
+
+.heart2{
+    left: 20%;
+    animation-delay: 1s;
+}
+
+.heart3{
+    left: 70%;
+    animation-delay: 2s;
+}
+
+@keyframes float{
+
+    0%{
+        top: 100%;
+        opacity: 0;
+    }
+
+    50%{
+        opacity: 1;
+    }
+
+    100%{
+        top: -10%;
+        opacity: 0;
+    }
+
+}
